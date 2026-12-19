@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#101B2B">
+  <title>Page Not Found | Jared · Research Notes</title>
+  <meta name="description" content="The page you requested could not be found. Return to Jared · Research Notes or browse the research library.">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:title" content="Page Not Found | Jared · Research Notes">
+  <meta property="og:description" content="This page is not part of the research archive.">
+  <!-- GitHub Pages can serve 404.html at any missing path. Probe whether the
+       first URL segment is a project-site prefix, then resolve shared assets
+       and links from the detected base. Works at a domain root, a project
+       subpath (username.github.io/repository/), and the local preview. -->
+  <base id="site-base" href="./">
+  <!-- Assets are resolved by the script at the end of head. Keeping href/src out
+       of the initial markup stops the preload scanner from guessing a wrong
+       relative path before the base is known. -->
+  <link rel="icon" data-site-asset="assets/images/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" data-site-asset="assets/css/site.min.css">
+  <script type="module" data-site-asset="assets/js/app.min.js"></script>
+  <script>
+    (function () {
+      var segments = location.pathname.split("/").filter(Boolean);
+      var candidates = segments.length ? ["/" + segments[0] + "/", "/"] : ["/"];
+      var index = 0;
+
+      function applyBase(base) {
+        document.getElementById("site-base").href = base;
+        var assets = document.querySelectorAll("[data-site-asset]");
+        for (var i = 0; i < assets.length; i += 1) {
+          var element = assets[i];
+          var assetPath = element.getAttribute("data-site-asset");
+          if (element.tagName === "LINK") element.href = assetPath;
+          else element.src = assetPath;
+        }
+      }
+
+      function tryNext() {
+        if (index >= candidates.length) {
+          applyBase("/");
+          return;
+        }
+        var candidate = candidates[index++];
+        fetch(candidate + "data/site.json", { method: "HEAD", cache: "no-store" })
+          .then(function (response) { return response.ok; })
+          .catch(function () { return false; })
+          .then(function (exists) { if (exists) applyBase(candidate); else tryNext(); });
+      }
+
+      tryNext();
+    })();
+  </script>
+</head>
+<body data-page="not-found" data-active="">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main-content" tabindex="-1">
+    <section class="not-found" aria-labelledby="not-found-title">
+      <div class="container not-found__inner">
+        <p class="not-found__code" aria-hidden="true">4<span>0</span>4</p>
+        <div class="not-found__copy">
+          <p class="eyebrow">Error · Off the Index</p>
+          <h1 id="not-found-title">这一页，不在研究索引里。</h1>
+          <p class="not-found__desc">你访问的地址可能已经变更、输入有误，或者这篇文章尚未公开发布。可以回到首页，或从下面的入口继续浏览。</p>
+          <div class="not-found__actions">
+            <a class="button button--primary" href="index.html">Back to Home</a>
+            <a class="button button--secondary" href="research/index.html">Explore Research</a>
+          </div>
+          <div class="not-found__hint">
+            <p>常用入口</p>
+            <ul class="not-found__links">
+              <li><a class="text-link" href="intelligence/index.html">Technology Intelligence</a></li>
+              <li><a class="text-link" href="research/index.html">Research Library</a></li>
+              <li><a class="text-link" href="topics/index.html">Research Topics</a></li>
+              <li><a class="text-link" href="about.html">About Jared</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <noscript>
+    <div class="container"><div class="state-panel" style="margin: 36px 0"><h2>Use the links above to continue</h2><p>Shared navigation needs JavaScript. You can still open any of the archive links on this page.</p></div></div>
+  </noscript>
+</body>
+</html>
