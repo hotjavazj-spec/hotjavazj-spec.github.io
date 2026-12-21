@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="S.6088 影响的 AI 芯片产业链环节">
+<rect width="1000" height="620" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
+<marker id="ard" viewBox="0 0 10 10" refX="5" refY="9" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 0 L5 10 z" fill="#64748b"/></marker></defs>
+<style>text{font-family:"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif";fill:#1f2937}</style>
+<text x="36" y="56" text-anchor="start" style="font-size:38px;font-weight:700;fill:#1f2937">S.6088 影响 AI 芯片产业链的哪些环节</text>
+<text x="36" y="92" text-anchor="start" style="font-size:23px;font-weight:400;fill:#6b7280">按法案条款整理的产业链示意，法案尚未生效</text>
+<rect x="36" y="118" width="222" height="440" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="147.0" y="152" text-anchor="middle" style="font-size:21px;font-weight:400;fill:#4b5563">上游</text>
+<text x="147.0" y="190" text-anchor="middle" style="font-size:27px;font-weight:700;fill:#7c3aed">半导体设备</text>
+<line x1="54" y1="206" x2="240" y2="206" stroke="#7c3aed" stroke-width="1.5" opacity="0.45"/>
+<text x="54" y="242" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">MATCH 部分推动盟友</text>
+<text x="54" y="276" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">管制关键节点设备</text>
+<text x="54" y="310" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">包括 DUV 浸没式</text>
+<text x="54" y="344" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">光刻机、先进硅通孔、</text>
+<text x="54" y="378" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">混合键合设备等</text>
+<text x="54" y="412" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">盟友不跟进时，美国可</text>
+<text x="54" y="446" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">延伸管辖到盟友设备</text>
+<text x="147.0" y="540" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#4b5563">ASML、东京电子等</text>
+<line x1="259" y1="330" x2="274" y2="330" stroke="#64748b" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="276" y="118" width="222" height="440" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="387.0" y="152" text-anchor="middle" style="font-size:21px;font-weight:400;fill:#4b5563">中游</text>
+<text x="387.0" y="190" text-anchor="middle" style="font-size:27px;font-weight:700;fill:#2563eb">AI 芯片设计与销售</text>
+<line x1="294" y1="206" x2="480" y2="206" stroke="#2563eb" stroke-width="1.5" opacity="0.45"/>
+<text x="294" y="242" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">受管辖芯片需许可证</text>
+<text x="294" y="276" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">并受 50% 配额约束</text>
+<text x="294" y="310" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">受限芯片对关注国家</text>
+<text x="294" y="344" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">一律拒绝许可</text>
+<text x="294" y="378" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">出口数据中心芯片须有</text>
+<text x="294" y="412" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">防转移安全机制</text>
+<text x="294" y="446" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">民事罚款上限提至</text>
+<text x="294" y="480" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">120 万美元</text>
+<text x="387.0" y="540" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#4b5563">Nvidia、AMD 等</text>
+<line x1="499" y1="330" x2="514" y2="330" stroke="#64748b" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="516" y="118" width="222" height="440" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="2.5"/>
+<text x="627.0" y="152" text-anchor="middle" style="font-size:21px;font-weight:400;fill:#4b5563">下游</text>
+<text x="627.0" y="190" text-anchor="middle" style="font-size:27px;font-weight:700;fill:#b45309">云与算力租赁</text>
+<line x1="534" y1="206" x2="720" y2="206" stroke="#b45309" stroke-width="1.5" opacity="0.45"/>
+<text x="534" y="242" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">生效后 60 天内，</text>
+<text x="534" y="276" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">商务部须发布规则</text>
+<text x="534" y="310" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">关注国家主体远程</text>
+<text x="534" y="344" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">使用芯片需许可</text>
+<text x="534" y="378" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">Nvidia 已要求云厂商</text>
+<text x="534" y="412" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">审查下游客户</text>
+<text x="534" y="446" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">（CNBC 12 月 18 日）</text>
+<text x="627.0" y="540" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#4b5563">海外云厂商、AI 云</text>
+<line x1="739" y1="330" x2="754" y2="330" stroke="#64748b" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="756" y="118" width="222" height="440" rx="14" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5"/>
+<text x="867.0" y="152" text-anchor="middle" style="font-size:21px;font-weight:400;fill:#4b5563">终端</text>
+<text x="867.0" y="190" text-anchor="middle" style="font-size:27px;font-weight:700;fill:#b91c1c">关注国家需求方</text>
+<line x1="774" y1="206" x2="960" y2="206" stroke="#b91c1c" stroke-width="1.5" opacity="0.45"/>
+<text x="774" y="242" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">直接购买受限芯片</text>
+<text x="774" y="276" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">的路径被关闭</text>
+<text x="774" y="310" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">远程租用算力</text>
+<text x="774" y="344" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">也将纳入许可</text>
+<text x="774" y="378" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">走私路径面临</text>
+<text x="774" y="412" text-anchor="start" style="font-size:21px;font-weight:400;fill:#1f2937">追踪和更高罚款</text>
+<text x="867.0" y="540" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#4b5563">中国、香港、澳门等</text>
+<text x="36" y="604" text-anchor="start" style="font-size:20px;font-weight:400;fill:#6b7280">来源：GovInfo S.6088 文本；Nvidia 要求云厂商审查下游客户据 CNBC 2026-12-18 报道。</text>
+</svg>

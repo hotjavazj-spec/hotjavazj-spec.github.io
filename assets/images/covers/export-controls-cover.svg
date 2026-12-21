@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="美国参议院通过芯片出口管制法案 S.6088 封面示意">
+<rect width="1000" height="620" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker></defs>
+<style>text{font-family:"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif";fill:#1f2937} .t{font-size:40px;font-weight:700} .s{font-size:25px;fill:#6b7280}</style>
+<text x="50" y="78" text-anchor="start" style="font-size:42px;font-weight:700;fill:#1f2937">美国参议院通过芯片出口管制法案</text>
+<text x="50" y="124" text-anchor="start" style="font-size:27px;font-weight:400;fill:#6b7280">S.6088《出口管制现代化法案》：两类芯片、设备与云端算力</text>
+<rect x="50" y="170" width="425" height="300" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="76" y="222" text-anchor="start" style="font-size:32px;font-weight:700;fill:#1e3a5f">受管辖芯片</text>
+<text x="76" y="266" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">例：TPP ≥ 4,800，或 ECCN 3A090/4A090</text>
+<rect x="76" y="300" width="373" height="64" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="262" y="341" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#1e3a5f">需许可证 + 50% 配额</text>
+<text x="76" y="410" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">国会在批准前至少 15 天收到</text>
+<text x="76" y="444" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">许可证申请和拟议许可证</text>
+<rect x="525" y="170" width="425" height="300" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5"/>
+<text x="551" y="222" text-anchor="start" style="font-size:32px;font-weight:700;fill:#b91c1c">受限芯片</text>
+<text x="551" y="266" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">TPP ≥ 21,000 或 DRAM 带宽 ≥ 6,500 GB/s</text>
+<rect x="551" y="300" width="373" height="64" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="737" y="341" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#b91c1c">一律拒绝许可证</text>
+<text x="551" y="410" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">面向关注国家实体，</text>
+<text x="551" y="444" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">包括中国、香港、澳门等</text>
+<rect x="50" y="496" width="900" height="70" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2.5"/>
+<text x="500" y="540" text-anchor="middle" style="font-size:27px;font-weight:700;fill:#b45309">参议院 12 月 20 日一致同意通过 · 众议院待表决 · 尚未成为法律</text>
+<text x="50" y="600" text-anchor="start" style="font-size:21px;font-weight:400;fill:#6b7280">封面示意图。来源：GovInfo S.6088 参议院通过文本；Roll Call。</text>
+</svg>
