@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" width="1000" height="820" role="img" aria-label="三代 OpenAI 模型设计的 RISC-V 核心估算吞吐对比">
+<rect width="1000" height="820" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="40" y="64" text-anchor="start" style="font-size:42px;font-weight:700;fill:#1f2937">AI 设计的 RISC-V 核心：估算吞吐</text>
+<text x="40" y="108" text-anchor="start" style="font-size:26px;font-weight:400;fill:#6b7280">相对乱序 RISC-V 参考核心的倍数；模拟与 EDA 估算</text>
+<text x="280" y="222" text-anchor="end" style="font-size:30px;font-weight:700;fill:#1f2937">参考核心</text>
+<rect x="300" y="170" width="101.8" height="78" rx="8" fill="#94a3b8"/>
+<text x="417.8181818181818" y="222" text-anchor="start" style="font-size:32px;font-weight:700;fill:#1e3a5f">1.0×</text>
+<text x="280" y="352" text-anchor="end" style="font-size:30px;font-weight:700;fill:#1f2937">GPT-6.2 Astra</text>
+<rect x="300" y="300" width="162.9" height="78" rx="8" fill="#93c5fd"/>
+<text x="478.9090909090909" y="352" text-anchor="start" style="font-size:32px;font-weight:700;fill:#1e3a5f">1.6×</text>
+<text x="280" y="482" text-anchor="end" style="font-size:30px;font-weight:700;fill:#1f2937">GPT-6.3 Astra</text>
+<rect x="300" y="430" width="213.8" height="78" rx="8" fill="#60a5fa"/>
+<text x="529.8181818181818" y="482" text-anchor="start" style="font-size:32px;font-weight:700;fill:#1e3a5f">2.1×</text>
+<text x="280" y="612" text-anchor="end" style="font-size:30px;font-weight:700;fill:#1f2937">GPT-Ada</text>
+<rect x="300" y="560" width="509.1" height="78" rx="8" fill="#2563eb"/>
+<text x="825.090909090909" y="612" text-anchor="start" style="font-size:32px;font-weight:700;fill:#1e3a5f">5.0×</text>
+<line x1="300" y1="150" x2="300" y2="680" stroke="#cbd5e1" stroke-width="3"/>
+<rect x="40" y="700" width="920" height="70" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5"/>
+<text x="60" y="744" text-anchor="start" style="font-size:27px;font-weight:700;fill:#047857">GPT-Ada：最高推理强度下 90% 的设计满足全部三项标准</text>
+<text x="40" y="806" text-anchor="start" style="font-size:22px;font-weight:400;fill:#6b7280">来源：OpenAI Voyager 官方发布页，2026 年 12 月 21 日。结果为模拟估算，未流片。</text>
+</svg>

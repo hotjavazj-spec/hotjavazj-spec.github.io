@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900" role="img" aria-label="公开模型与 Voyager 邀请制的访问方式对比">
+<rect width="1000" height="900" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="40" y="64" text-anchor="start" style="font-size:42px;font-weight:700;fill:#1f2937">前沿模型的两种提供方式</text>
+<text x="40" y="108" text-anchor="start" style="font-size:26px;font-weight:400;fill:#6b7280">依据 OpenAI Voyager 官方发布页整理；示意图</text>
+<rect x="40" y="150" width="440" height="560" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="520" y="150" width="440" height="560" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2.5"/>
+<text x="260" y="206" text-anchor="middle" style="font-size:34px;font-weight:700;fill:#1e3a5f">公开模型</text>
+<text x="740" y="206" text-anchor="middle" style="font-size:34px;font-weight:700;fill:#b45309">OpenAI Voyager</text>
+<text x="66" y="270" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">代表模型</text>
+<text x="66" y="310" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">GPT-6.3 Astra 等</text>
+<text x="66" y="378" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">谁能使用</text>
+<text x="66" y="418" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">公众、订阅用户、开发者</text>
+<text x="66" y="486" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">获取方式</text>
+<text x="66" y="526" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">ChatGPT、API 等公开渠道</text>
+<text x="66" y="594" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">开放节奏</text>
+<text x="66" y="634" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">发布后向所有人开放</text>
+<text x="546" y="270" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">首个模型</text>
+<text x="546" y="310" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">GPT-Ada</text>
+<text x="546" y="378" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">谁能使用</text>
+<text x="546" y="418" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">少数受邀企业和研究机构</text>
+<text x="546" y="486" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">获取方式</text>
+<text x="546" y="526" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">按具体用途授予访问</text>
+<text x="546" y="594" text-anchor="start" style="font-size:25px;font-weight:400;fill:#6b7280">开放节奏</text>
+<text x="546" y="634" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">先在伙伴场景验证</text>
+<text x="546" y="670" text-anchor="start" style="font-size:28px;font-weight:700;fill:#1f2937">之后再考虑扩大</text>
+<rect x="40" y="740" width="920" height="110" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2.5"/>
+<text x="66" y="784" text-anchor="start" style="font-size:26px;font-weight:400;fill:#6b7280">Voyager 首批伙伴（官方页面列出）</text>
+<text x="66" y="826" text-anchor="start" style="font-size:29px;font-weight:700;fill:#1e3a5f">AMD、Shopify、Epic Games、Higgsfield、Diode Computers</text>
+<text x="40" y="882" text-anchor="start" style="font-size:22px;font-weight:400;fill:#6b7280">来源：OpenAI，Introducing OpenAI Voyager，2026 年 12 月 21 日。</text>
+</svg>
