@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" width="1000" height="860" role="img" aria-label="Nvidia 封装基板供应与揖斐电扩产时间线">
+<rect width="1000" height="860" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="40" y="64" text-anchor="start" style="font-size:42px;font-weight:700;fill:#1f2937">基板新增供应的时间线</text>
+<text x="40" y="108" text-anchor="start" style="font-size:26px;font-weight:400;fill:#6b7280">按公开报道整理的时间节点；示意图</text>
+<line x1="250" y1="150" x2="250" y2="790" stroke="#cbd5e1" stroke-width="4"/>
+<text x="222" y="178" text-anchor="end" style="font-size:27px;font-weight:700;fill:#2563eb">2026-10-21</text>
+<circle cx="250" cy="170" r="11" fill="#2563eb"/>
+<text x="280" y="172" text-anchor="start" style="font-size:27px;font-weight:700;fill:#1f2937">Nvidia 宣布与揖斐电、三星电机、欣兴等</text>
+<text x="280" y="208" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">伙伴的产能协议，目标三年内基板产能增至 2.5 倍</text>
+<text x="222" y="270" text-anchor="end" style="font-size:27px;font-weight:700;fill:#1e3a5f">2026-11-30</text>
+<circle cx="250" cy="262" r="11" fill="#1e3a5f"/>
+<text x="280" y="264" text-anchor="start" style="font-size:27px;font-weight:700;fill:#1f2937">揖斐电与大野町签用地取得基本协定</text>
+<text x="280" y="300" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">四座新工厂的长期构想，总投资约 2 万亿日元</text>
+<text x="222" y="362" text-anchor="end" style="font-size:27px;font-weight:700;fill:#047857">2026-12-18</text>
+<circle cx="250" cy="354" r="11" fill="#047857"/>
+<text x="280" y="356" text-anchor="start" style="font-size:27px;font-weight:700;fill:#1f2937">三星电机为 Nvidia Rubin GPU 发出载板样品</text>
+<text x="280" y="392" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">报道称量产时间在 2027 年下半年</text>
+<text x="222" y="454" text-anchor="end" style="font-size:27px;font-weight:700;fill:#b45309">2026-12-22</text>
+<circle cx="250" cy="446" r="11" fill="#b45309"/>
+<text x="280" y="448" text-anchor="start" style="font-size:27px;font-weight:700;fill:#1f2937">揖斐电社长：产能基本排到 2035 年</text>
+<text x="280" y="484" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">2030 年产能约 2 倍，需求约 3.5 倍</text>
+<text x="222" y="546" text-anchor="end" style="font-size:27px;font-weight:700;fill:#047857">2027 Q2 起</text>
+<circle cx="250" cy="538" r="11" fill="#047857"/>
+<text x="280" y="540" text-anchor="start" style="font-size:27px;font-weight:700;fill:#1f2937">欣兴 KF 扩建项目开始增加供应</text>
+<text x="280" y="576" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">报道称 2028 年年中满产</text>
+<text x="222" y="638" text-anchor="end" style="font-size:27px;font-weight:700;fill:#2563eb">2028 Q1 起</text>
+<circle cx="250" cy="630" r="11" fill="#2563eb"/>
+<text x="280" y="632" text-anchor="start" style="font-size:27px;font-weight:700;fill:#1f2937">揖斐电大野工厂扩建产能开始逐步释放</text>
+<text x="280" y="668" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">目标为该工厂产能达到现在的 3 倍</text>
+<text x="222" y="730" text-anchor="end" style="font-size:27px;font-weight:700;fill:#1e3a5f">2030 年后</text>
+<circle cx="250" cy="722" r="11" fill="#1e3a5f"/>
+<text x="280" y="724" text-anchor="start" style="font-size:27px;font-weight:700;fill:#1f2937">揖斐电四座新工厂陆续投产</text>
+<text x="280" y="760" text-anchor="start" style="font-size:24px;font-weight:400;fill:#4b5563">即便如此，社长预计仍追不上需求</text>
+<text x="40" y="842" text-anchor="start" style="font-size:22px;font-weight:400;fill:#6b7280">来源：Securities.io、FourWeekMBA、华尔街见闻、BigGo 财经对公开公告和采访的报道。</text>
+</svg>

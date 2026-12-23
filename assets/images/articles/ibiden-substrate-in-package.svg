@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900" role="img" aria-label="AI 加速器封装中封装基板的位置">
+<rect width="1000" height="900" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="40" y="64" text-anchor="start" style="font-size:42px;font-weight:700;fill:#1f2937">封装基板在 AI 加速器封装中的位置</text>
+<text x="40" y="108" text-anchor="start" style="font-size:26px;font-weight:400;fill:#6b7280">示意图，不按比例；层间关系依据公开报道整理</text>
+<rect x="250" y="150" width="170" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="445" y="150" width="170" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="640" y="150" width="170" height="110" rx="12" fill="#ecfeff" stroke="#0e7490" stroke-width="2.5"/>
+<text x="335" y="215" text-anchor="middle" style="font-size:30px;font-weight:700;fill:#1e3a5f">计算裸片</text>
+<text x="530" y="215" text-anchor="middle" style="font-size:30px;font-weight:700;fill:#1e3a5f">计算裸片</text>
+<text x="725" y="215" text-anchor="middle" style="font-size:30px;font-weight:700;fill:#0e7490">HBM 堆叠</text>
+<rect x="250" y="290" width="560" height="80" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2.5"/>
+<text x="530.0" y="340" text-anchor="middle" style="font-size:30px;font-weight:700;fill:#334155">中介层（如 CoWoS 的硅中介层）</text>
+<rect x="220" y="400" width="620" height="100" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3.5"/>
+<text x="530.0" y="445" text-anchor="middle" style="font-size:34px;font-weight:700;fill:#b45309">封装基板（IC 载板）</text>
+<text x="530.0" y="482" text-anchor="middle" style="font-size:24px;font-weight:400;fill:#4b5563">揖斐电等载板厂生产的一层</text>
+<rect x="190" y="530" width="680" height="80" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="530.0" y="580" text-anchor="middle" style="font-size:30px;font-weight:700;fill:#4b5563">服务器电路板（PCB）</text>
+<rect x="36" y="384" width="172" height="132" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2.5"/>
+<text x="122" y="424" text-anchor="middle" style="font-size:24px;font-weight:400;fill:#4b5563">主要作用</text>
+<text x="122" y="462" text-anchor="middle" style="font-size:27px;font-weight:700;fill:#b45309">承托封装</text>
+<text x="122" y="498" text-anchor="middle" style="font-size:23px;font-weight:400;fill:#4b5563">供电、引出信号</text>
+<line x1="208" y1="450" x2="219" y2="450" stroke="#64748b" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="40" y="650" width="920" height="190" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2.5"/>
+<text x="66" y="694" text-anchor="start" style="font-size:26px;font-weight:700;fill:#1e3a5f">为什么载板需求增长快于芯片数量（揖斐电 10 月 30 日业绩说明会口径）</text>
+<text x="66" y="736" text-anchor="start" style="font-size:27px;font-weight:400;fill:#1f2937">到 2030 年：AI GPU 与 ASIC 数量约为 2026 年的 1.8 倍</text>
+<text x="66" y="776" text-anchor="start" style="font-size:27px;font-weight:400;fill:#1f2937">同期：平均每颗芯片需要的载板线路加工量增至约 3 倍</text>
+<text x="66" y="816" text-anchor="start" style="font-size:27px;font-weight:700;fill:#b45309">两者相乘：按线路加工面积（SAP 面积）计算的需求约为 5.4 倍</text>
+<text x="40" y="878" text-anchor="start" style="font-size:22px;font-weight:400;fill:#6b7280">来源：华尔街见闻、The Inference 转述的揖斐电说明会内容；2026 年 10 月 30 日。</text>
+</svg>

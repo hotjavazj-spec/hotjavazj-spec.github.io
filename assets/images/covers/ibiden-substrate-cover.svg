@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="揖斐电封装基板产能排到 2035 年 封面示意">
+<rect width="1200" height="630" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="60" y="96" text-anchor="start" style="font-size:48px;font-weight:700;fill:#1f2937">揖斐电：AI 封装基板产能基本排到 2035 年</text>
+<text x="60" y="148" text-anchor="start" style="font-size:30px;font-weight:400;fill:#6b7280">供给瓶颈从 HBM、先进封装延伸到封装基板</text>
+<rect x="60" y="220" width="340" height="290" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2.5"/>
+<text x="88" y="282" text-anchor="start" style="font-size:30px;font-weight:700;fill:#b45309">产能排期</text>
+<text x="88" y="372" text-anchor="start" style="font-size:56px;font-weight:700;fill:#1e3a5f">2035 年</text>
+<text x="88" y="440" text-anchor="start" style="font-size:25px;font-weight:400;fill:#4b5563">只剩少量余量可接新客户</text>
+<rect x="430" y="220" width="340" height="290" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="458" y="282" text-anchor="start" style="font-size:30px;font-weight:700;fill:#2563eb">2030 年产能</text>
+<text x="458" y="372" text-anchor="start" style="font-size:56px;font-weight:700;fill:#1e3a5f">约 2 倍</text>
+<text x="458" y="440" text-anchor="start" style="font-size:25px;font-weight:400;fill:#4b5563">相对当前水平</text>
+<rect x="800" y="220" width="340" height="290" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5"/>
+<text x="828" y="282" text-anchor="start" style="font-size:30px;font-weight:700;fill:#047857">2030 年需求</text>
+<text x="828" y="372" text-anchor="start" style="font-size:56px;font-weight:700;fill:#1e3a5f">约 3.5 倍</text>
+<text x="828" y="440" text-anchor="start" style="font-size:25px;font-weight:400;fill:#4b5563">相对当前水平</text>
+<text x="60" y="585" text-anchor="start" style="font-size:22px;font-weight:400;fill:#6b7280">来源：Bloomberg 对揖斐电社长河岛浩二的采访，2026 年 12 月 22 日；示意图。</text>
+</svg>
