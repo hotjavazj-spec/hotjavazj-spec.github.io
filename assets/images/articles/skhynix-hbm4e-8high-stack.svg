@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680" role="img" aria-label="8 层 32GB HBM4E 堆叠构成示意">
+<rect width="1000" height="680" fill="#ffffff"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="40" y="52" style="font-size:28px;font-weight:700">8 层 32GB HBM4E 的堆叠构成</text>
+<text x="40" y="84" style="font-size:16px;fill:#6b7280">结构示意，垂直比例和内部连线不代表实物</text>
+<rect x="250" y="130" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="153" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="250" y="172" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="195" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="250" y="214" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="237" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="250" y="256" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="279" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="250" y="298" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="321" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="250" y="340" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="363" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="250" y="382" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="405" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="250" y="424" width="280" height="34" rx="3" fill="#93c5fd" stroke="#2563eb"/><text x="390" y="447" text-anchor="middle" style="font-size:16px">32Gb DRAM 裸片</text>
+<rect x="230" y="470" width="320" height="46" rx="4" fill="#1e3a5f"/>
+<text x="390" y="500" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#ffffff">底部逻辑基片 · 12 纳米</text>
+<rect x="210" y="528" width="360" height="32" rx="4" fill="#e5e7eb" stroke="#9ca3af"/>
+<text x="390" y="550" text-anchor="middle" style="font-size:15px;fill:#374151">封装与基板位置（示意）</text>
+<text x="70" y="250" style="font-size:18px;font-weight:700">8 层</text>
+<text x="70" y="276" style="font-size:15px;fill:#4b5563">8 × 32Gb</text>
+<text x="70" y="300" style="font-size:15px;fill:#4b5563">= 32GB</text>
+<rect x="620" y="150" width="330" height="360" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="646" y="196" style="font-size:20px;font-weight:700">官方公布的组合</text>
+<text x="646" y="246" style="font-size:17px">容量：32GB</text>
+<text x="646" y="286" style="font-size:17px">层数：8 层</text>
+<text x="646" y="326" style="font-size:17px">DRAM：1c 工艺，32Gb</text>
+<text x="646" y="366" style="font-size:17px">底部逻辑基片：12 纳米</text>
+<text x="646" y="406" style="font-size:17px">封装：Advanced MR-MUF</text>
+<text x="646" y="456" style="font-size:15px;fill:#6b7280">单针速率超过 16Gbps</text>
+<text x="40" y="620" style="font-size:15px;fill:#6b7280">来源：SK hynix Newsroom，2026 年 12 月 27 日。8 × 32Gb = 256Gb = 32GB。</text>
+<text x="40" y="646" style="font-size:15px;fill:#6b7280">示意图，不表示 TSV 数量、凸点或封装外形。</text>
+</svg>

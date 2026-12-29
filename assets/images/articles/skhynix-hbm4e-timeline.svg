@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" width="1100" height="620" role="img" aria-label="HBM4E 从送样到量产的时间线">
+<rect width="1100" height="620" fill="#ffffff"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="40" y="50" style="font-size:28px;font-weight:700">HBM4 与 HBM4E：送样和量产时间线</text>
+<text x="40" y="82" style="font-size:16px;fill:#6b7280">按公开报道整理的示意，不是完整产品路线图</text>
+<line x1="70" y1="250" x2="1030" y2="250" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="140" cy="250" r="10" fill="#64748b"/>
+<circle cx="360" cy="250" r="10" fill="#b45309"/>
+<circle cx="560" cy="250" r="10" fill="#2563eb"/>
+<circle cx="800" cy="250" r="10" fill="#1d4ed8"/>
+<circle cx="980" cy="250" r="10" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+<text x="140" y="150" text-anchor="middle" style="font-size:16px;font-weight:700">2026 年 2 月</text>
+<text x="140" y="176" text-anchor="middle" style="font-size:15px">三星率先量产</text>
+<text x="140" y="200" text-anchor="middle" style="font-size:15px">并供应 HBM4</text>
+<text x="360" y="300" text-anchor="middle" style="font-size:16px;font-weight:700">2026 年 5 月 29 日</text>
+<text x="360" y="326" text-anchor="middle" style="font-size:15px">三星送出 12 层</text>
+<text x="360" y="350" text-anchor="middle" style="font-size:15px">HBM4E 样品</text>
+<text x="560" y="150" text-anchor="middle" style="font-size:16px;font-weight:700">2026 年 6 月</text>
+<text x="560" y="176" text-anchor="middle" style="font-size:15px">SK 海力士送出</text>
+<text x="560" y="200" text-anchor="middle" style="font-size:15px">12 层 48GB 样品</text>
+<text x="800" y="300" text-anchor="middle" style="font-size:16px;font-weight:700">2026 年 12 月 27 日</text>
+<text x="800" y="326" text-anchor="middle" style="font-size:15px">SK 海力士开始</text>
+<text x="800" y="350" text-anchor="middle" style="font-size:15px">8 层 32GB 量产</text>
+<text x="980" y="150" text-anchor="middle" style="font-size:16px;font-weight:700">2027 年上半年</text>
+<text x="980" y="176" text-anchor="middle" style="font-size:15px">三星计划开始</text>
+<text x="980" y="200" text-anchor="middle" style="font-size:15px">HBM4E 量产</text>
+<rect x="70" y="420" width="960" height="110" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="94" y="462" style="font-size:16px">实心节点是已发生的公开进展；空心节点是三星在 2026 年 10 月业绩会上给出的计划，下半年再扩大产量。</text>
+<text x="94" y="496" style="font-size:16px">样品送出不等于量产。SK 海力士此次量产的是 8 层产品，不是 6 月送样的 12 层产品。</text>
+<text x="40" y="580" style="font-size:15px;fill:#6b7280">来源：SK hynix Newsroom、Yonhap、Korea Herald，2026 年 12 月 27 日。</text>
+</svg>

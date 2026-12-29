@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="SK 海力士 HBM4E 量产产品公开规格">
+<rect width="1000" height="620" fill="#ffffff"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1f2937}</style>
+<text x="40" y="52" style="font-size:28px;font-weight:700">SK 海力士 HBM4E 量产产品的公开规格</text>
+<text x="40" y="84" style="font-size:16px;fill:#6b7280">只列官方新闻稿写明的项目，未公布的绝对值不补</text>
+<rect x="40" y="120" width="290" height="190" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="64" y="168" style="font-size:18px;fill:#2563eb;font-weight:700">规格</text>
+<text x="64" y="230" style="font-size:36px;font-weight:700">8 层 · 32GB</text>
+<text x="64" y="274" style="font-size:16px;fill:#4b5563">8 颗 32Gb DRAM</text>
+<rect x="355" y="120" width="290" height="190" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+<text x="379" y="168" style="font-size:18px;fill:#047857;font-weight:700">单针速率</text>
+<text x="379" y="230" style="font-size:36px;font-weight:700">超过 16Gbps</text>
+<text x="379" y="274" style="font-size:16px;fill:#4b5563">公司称业内领先</text>
+<rect x="670" y="120" width="290" height="190" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text x="694" y="168" style="font-size:18px;fill:#b45309;font-weight:700">功耗效率</text>
+<text x="694" y="230" style="font-size:34px;font-weight:700">提升超过 20%</text>
+<text x="694" y="274" style="font-size:16px;fill:#4b5563">相对上一代 HBM4</text>
+<rect x="40" y="340" width="920" height="180" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="68" y="388" style="font-size:18px;font-weight:700">制造组合</text>
+<text x="68" y="432" style="font-size:18px">DRAM：第六代 10 纳米级（1c）</text>
+<text x="68" y="468" style="font-size:18px">底部逻辑基片：12 纳米</text>
+<text x="500" y="432" style="font-size:18px">封装：Advanced MR-MUF</text>
+<text x="500" y="468" style="font-size:18px">阶段：量产开始，先供客户认证</text>
+<text x="40" y="575" style="font-size:15px;fill:#6b7280">来源：SK hynix Newsroom，2026 年 12 月 27 日。公司口径，未见独立测试。</text>
+</svg>
