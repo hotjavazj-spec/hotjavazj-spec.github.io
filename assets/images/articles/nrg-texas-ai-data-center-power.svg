@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#faf6ec"/>
+<g font-family="Noto Sans CJK SC, Noto Serif CJK SC, sans-serif" fill="#172b4d">
+<text x="60" y="72" font-size="38" font-weight="700">NRG 德州燃气电厂：为 AI 数据中心新建电源</text>
+<text x="60" y="112" font-size="22" fill="#4b5870">德州 Donie 附近｜两套联合循环机组｜总装机 1.2 吉瓦｜投资约 32 亿美元</text>
+<text x="60" y="168" font-size="26" font-weight="700">装机容量分配</text>
+<rect x="60" y="188" width="900" height="80" rx="6" fill="#173b70"/>
+<rect x="960" y="188" width="180" height="80" fill="#d5a83e"/>
+<text x="510" y="238" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">约 1 吉瓦：云与 AI 数据中心</text>
+<text x="1050" y="237" text-anchor="middle" font-size="24" font-weight="700" fill="#172b4d">200 兆瓦</text>
+<text x="1140" y="300" text-anchor="end" font-size="21" fill="#4b5870">200 兆瓦可支援 ERCOT 电网</text>
+<line x1="90" y1="375" x2="1110" y2="375" stroke="#8da3bf" stroke-width="4"/>
+<circle cx="180" cy="375" r="12" fill="#173b70"/>
+<circle cx="600" cy="375" r="12" fill="#173b70"/>
+<circle cx="1020" cy="375" r="12" fill="#173b70"/>
+<text x="180" y="420" text-anchor="middle" font-size="27" font-weight="700">2026 年 12 月 30 日</text>
+<text x="600" y="420" text-anchor="middle" font-size="27" font-weight="700">2029 年底</text>
+<text x="1020" y="420" text-anchor="middle" font-size="27" font-weight="700">2030 年初</text>
+<text x="180" y="455" text-anchor="middle" font-size="21">宣布签署 15 年购电协议</text>
+<text x="600" y="455" text-anchor="middle" font-size="21">首台机组预计投运</text>
+<text x="1020" y="455" text-anchor="middle" font-size="21">全部签约容量预计到位</text>
+<line x1="60" y1="500" x2="1140" y2="500" stroke="#d5ccb8" stroke-width="2"/>
+<text x="60" y="540" font-size="22">全面运行后预计：每年约 5 亿美元调整后 EBITDA，约 3.75 亿美元自由现金流（扣除增长投资前）</text>
+<text x="60" y="584" font-size="20" fill="#4b5870">来源：NRG Energy 新闻稿（2026-12-30）。客户未具名；电厂尚未投运。</text>
+</g></svg>
