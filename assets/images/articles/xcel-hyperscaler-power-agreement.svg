@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#faf6ec"/>
+<g font-family="Noto Serif CJK SC, Noto Sans CJK SC, sans-serif" fill="#172b4d">
+<text x="56" y="68" font-size="34" font-weight="700">Xcel Energy：20 年供电协议与配套新增发电</text>
+<text x="56" y="108" font-size="22" fill="#4b5870">客户未具名｜8-K 报告日期 2026 年 12 月 30 日｜提交日期 2026 年 12 月 31 日</text>
+<text x="56" y="170" font-size="26" font-weight="700">约 4,400 兆瓦新增发电资源</text>
+<rect x="56" y="196" width="740" height="92" rx="6" fill="#173b70"/>
+<rect x="796" y="196" width="348" height="92" rx="6" fill="#d5a83e"/>
+<text x="426" y="252" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">3,000 兆瓦 公司自有</text>
+<text x="970" y="252" text-anchor="middle" font-size="26" font-weight="700">1,400 兆瓦 购电协议</text>
+<rect x="56" y="340" width="340" height="180" rx="10" fill="#ffffff" stroke="#d7d0c2"/>
+<rect x="430" y="340" width="340" height="180" rx="10" fill="#ffffff" stroke="#d7d0c2"/>
+<rect x="804" y="340" width="340" height="180" rx="10" fill="#ffffff" stroke="#d7d0c2"/>
+<text x="226" y="400" text-anchor="middle" font-size="24" fill="#4b5870">协议期限</text>
+<text x="226" y="460" text-anchor="middle" font-size="40" font-weight="700">20 年</text>
+<text x="600" y="400" text-anchor="middle" font-size="24" fill="#4b5870">增量资本投资</text>
+<text x="600" y="460" text-anchor="middle" font-size="40" font-weight="700">约 80 亿美元</text>
+<text x="974" y="400" text-anchor="middle" font-size="24" fill="#4b5870">监管文件</text>
+<text x="974" y="460" text-anchor="middle" font-size="36" font-weight="700">预计 2027 年提交</text>
+<text x="56" y="580" font-size="20" fill="#4b5870">4,400 兆瓦是支持该数据中心的新增发电容量，不是文件披露的数据中心用电负荷。</text>
+<text x="56" y="616" font-size="18" fill="#4b5870">来源：Xcel Energy Form 8-K。客户、地点、电源类型和开始供电时间未披露。</text>
+</g>
+</svg>
